@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# results and data stay local
+runs/
+toy_data/
+.cirlens/
